@@ -1,0 +1,19 @@
+# Booleans
+enabled_elytra: true
+enabled_firework: true
+
+# List worlds
+list_world:
+  - "world"
+  - "world_nether"
+
+
+# Messages
+help: "Use: &a/welytra reload|set|worlds"
+reload: "The configuration is &asuccesfully &freloaded"
+no_permission: "You &cdon't have permission to do that"
+send_worlds: "&fServer worlds: &a"
+elytra_off: "You have &cdisabled &fthe use of elytra"
+elytra_on: "You have &aenabled &fthe use of elytra"
+firework_off: "You have &cdisabled &fthe use of firework in flight"
+firework_on: "You have &aenabled &fthe use of firework in flight"

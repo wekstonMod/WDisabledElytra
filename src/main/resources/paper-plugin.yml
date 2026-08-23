@@ -1,0 +1,17 @@
+name: WElytra
+version: '${version}'
+
+main: net.Wekston.wElytra.WElytra
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ Wekston ]
+permissions:
+  welytra.commands:
+    default: op
+  welytra.reload:
+    default: op
+  welytra.set:
+    default: op
+  welytra.worlds:
+    default: op
